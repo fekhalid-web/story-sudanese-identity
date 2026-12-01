@@ -15,6 +15,7 @@ const narrationSources = new Map(
 const playedNarrations = new Set();
 const pendingNarrations = new Set();
 let activeNarrationScene = scenes.length ? scenes[0].id : null;
+let narrationEnabled = false;
 
 if (scenes[0]) scenes[0].classList.add('active');
 
@@ -63,6 +64,7 @@ function startSceneNarration(sceneId) {
   pendingNarrations.add(sceneId);
   narrationAudio.play().catch(error => {
     pendingNarrations.delete(sceneId);
+    if (error.name === 'NotAllowedError') narrationEnabled = false;
     if (error.name === 'AbortError' && sceneId !== activeNarrationScene) {
       return;
     }
@@ -84,7 +86,7 @@ function selectSceneNarration(sceneId) {
     updateNarrationButton();
   }
 
-  playSceneNarrationOnce(sceneId);
+  if (narrationEnabled) playSceneNarrationOnce(sceneId);
 }
 
 narrationAudio.addEventListener('play', updateNarrationButton);
@@ -113,6 +115,7 @@ narrationToggle.addEventListener('click', () => {
     return;
   }
   if (narrationAudio.ended) narrationAudio.currentTime = 0;
+  narrationEnabled = true;
   startSceneNarration(sceneId);
 });
 
