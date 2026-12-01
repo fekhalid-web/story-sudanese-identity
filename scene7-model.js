@@ -6,7 +6,7 @@
   const fileInput = document.querySelector('#scene-7-model-files');
   if (!section || !canvas || !status || !picker || !fileInput) return;
 
-  const modelPath = '3d_video/sudanbride.glb';
+  const modelPath = '3d_video/sudanbride-optimized.glb';
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   let renderer;
   let camera;
@@ -134,7 +134,7 @@
         isLoading = false;
         console.error(error);
         const message = temporaryUrl
-          ? 'Could not load that file. Choose sudanbride.glb.'
+          ? 'Could not load that file. Choose sudanbride-optimized.glb.'
           : window.location.protocol === 'file:'
             ? 'Your browser blocked the local GLB. Choose the model file below, or open the story through a local web server.'
             : 'Could not load the GLB. Choose the model file below.';
@@ -183,7 +183,7 @@
       isNearScene = entry.isIntersecting;
       if (isNearScene && !model && !isLoading) {
         if (window.location.protocol === 'file:') {
-          status.textContent = 'Your browser blocks automatic loading of local 3D files. Choose 3d_video/sudanbride.glb below, or open this story through a local web server.';
+          status.textContent = 'Your browser blocks automatic loading of local 3D files. Choose 3d_video/sudanbride-optimized.glb below, or open this story through a local web server.';
           picker.hidden = false;
         } else {
           loadModel();
@@ -215,3 +215,4 @@
     loadModel(temporaryUrl);
   });
 })();
+
