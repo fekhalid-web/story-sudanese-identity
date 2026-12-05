@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sudanese Story</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#scene-1" aria-label="Who Am I? - go to the beginning">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span>Sudanese Story</span>
+    </a>
+    <div class="topbar-controls" role="group" aria-label="Story controls">
+      <button class="motion-toggle narration-toggle" id="narration-toggle" type="button" aria-label="Play narration" aria-pressed="false">
+        <span class="narration-icon" aria-hidden="true">▶</span>
+        <span class="narration-label">Play narration</span>
+      </button>
+      <p class="narration-status" id="narration-status" role="status" aria-live="polite" hidden></p>
+      <button class="motion-toggle" id="motion-toggle" type="button" aria-pressed="false">
+        <span class="pause-icon" aria-hidden="true"></span>
+        <span class="motion-label">Pause motion</span>
+      </button>
+    </div>
+  </header>
+  <audio id="scene-narration" preload="none" hidden>
+    <source id="scene-narration-source" type="audio/mpeg">
+  </audio>
+
+  <main>
+    <section class="scene hero-scene" id="scene-1" data-title="Who Am I?" data-sound="Soft soundscape" aria-labelledby="title-1">
+      <div class="scene-backdrop scene-backdrop-one" aria-hidden="true"></div>
+      <div class="scene-content">
+        <article class="story-card">
+          <h1 id="title-1" aria-label="A Journey Through My Sudanese Identity"><span aria-hidden="true">A</span> <span aria-hidden="true">Journey</span> <span aria-hidden="true">Through</span> <span aria-hidden="true">My</span> <span aria-hidden="true">Sudanese</span> <span aria-hidden="true">Identity</span></h1> <br><br>
+       <p class="lede">I am more than a name or a place. I am a story shaped by my Sudanese roots, my culture, and the memories that help me belong.</p>
+         <a class="start-link" href="#scene-2">Begin the journey <span aria-hidden="true">↓</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="scene" id="scene-2" data-title="Where My Roots Begin" aria-labelledby="title-2">
+      <div class="scene-backdrop scene-backdrop-two" aria-hidden="true"></div>
+      <div class="scene-content">
+        <h2 class="animated-title" id="title-2"><span>Where</span> <span>My</span> <span>Roots</span> <span>Begin</span></h2>
+        <p class="scene-2-copy animated-copy">
+          <span>Sudan is where my story begins.</span>
+          <span>From the flowing Nile to wide golden lands,</span>
+          <span>Sudan holds history, family, and traditions.</span>
+          <span>My identity is carried through these places</span>
+          <span>and through the people who remember them.</span>
+        </p>
+        <button class="info-toggle" id="rivers-toggle" type="button" aria-expanded="false" aria-controls="rivers-details">Discover Where My Roots Begin</button>
+        <div class="scene-details" id="rivers-details" hidden>
+          <h3>Where two rivers meet</h3>
+          <p>At Al-Mogran in Khartoum, Sudan’s capital, the White Nile and Blue Nile converge. Their waters join to form the Nile, which flows north through Sudan and onward toward Egypt. This meeting point has shaped Khartoum’s geography and history.</p>
+        </div>
+        <figure class="scene-image-card">
+          <video id="scene-2-video" src="vedio/scene2.mp4" autoplay muted loop playsinline preload="metadata" aria-label="The Nile River and Sudanese landscape"></video>
+          <button class="video-sound-toggle" id="scene-2-sound-toggle" type="button" aria-pressed="false">Enable video music</button>
+        </figure>
+      </div>
+    </section>
+
+    <section class="scene" id="scene-3" data-title="The Beauty of My Culture" aria-labelledby="title-3">
+      <div class="scene-backdrop scene-backdrop-three" aria-hidden="true"></div>
+      <div class="scene-content">
+        <article class="scene-text-card">
+          <h2 class="animated-title" id="title-3"><span>The</span> <span>Beauty</span> <span>of</span> <span>My</span> <span>Culture</span></h2>
+          <p class="animated-copy">
+            <span>The beauty of Sudanese culture lives in music,</span>
+            <span>clothing, poetry, and celebration.</span>
+            <span>Bright colors express joy, while familiar</span>
+            <span>traditions connect each generation to the</span>
+            <span>one before it.</span>
+          </p>
+          <button class="info-toggle" id="tobe-toggle" type="button" aria-expanded="false" aria-controls="tobe-details">Discover the Sudanese Tobe</button>
+          <div class="scene-details" id="tobe-details" hidden>
+            <h3>A garment with history</h3>
+            <p>The tobe is a long piece of fabric traditionally wrapped around the body by Sudanese women, often over other clothing. Its colors, patterns, and styling vary, and it is worn in daily life as well as for weddings and celebrations. The tobe is both a personal style and a way to carry Sudanese heritage.</p>
+          </div>
+        </article>
+        <figure class="scene-image-card">
+          <video id="scene-3-video" src="vedio/scene3.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Sudanese culture and traditions"></video>
+          <button class="video-sound-toggle" id="scene-3-sound-toggle" type="button" aria-pressed="false">Enable video music</button>
+        </figure>
+      </div>
+    </section>
+
+    <section class="scene" id="scene-4" data-title="The Taste of Home" aria-labelledby="title-4">
+      <div class="scene-backdrop scene-backdrop-four" aria-hidden="true"></div>
+      <div class="scene-content">
+        <h2 class="animated-title" id="title-4"><span>The</span> <span>Taste</span> <span>of</span> <span>Home</span></h2>
+        <p class="animated-copy">
+          <span>Familiar dishes turn ordinary moments</span>
+          <span>into memories. Around a shared table,</span>
+          <span>Sudanese food brings family together</span>
+          <span>and reminds me that heritage can be</span>
+          <span>tasted, shared, and passed on.</span>
+        </p>
+        <button class="info-toggle" id="food-toggle" type="button" aria-expanded="false" aria-controls="food-details">Discover the Taste of Home</button>
+        <div class="scene-details" id="food-details" hidden>
+          <h3>The Taste of Home</h3>
+          <p>Sudanese food brings the taste of home to life! From traditional dishes like <em>asida with mullah</em> and falafel to refreshing drinks like <em>karkadeh, gongolez,</em> and <em>aradeeb</em>, every flavor reminds me of our culture, family, and traditions. Food is one of the beautiful ways we share our heritage and hospitality.</p>
+        </div>
+        <figure class="scene-image-card">
+          <video id="scene-4-video" src="vedio/scene4.mp4" autoplay muted loop playsinline preload="metadata" aria-label="A spread of Sudanese dishes served together"></video>
+          <button class="video-sound-toggle" id="scene-4-sound-toggle" type="button" aria-pressed="false">Enable video music</button>
+        </figure>
+      </div>
+    </section>
+
+    <section class="scene" id="scene-5" data-title="Language, Hospitality, and Connection" aria-labelledby="title-5">
+      <div class="scene-backdrop scene-backdrop-five" aria-hidden="true"></div>
+      <div class="scene-content">
+        <h2 class="animated-title" id="title-5"><span>Language,</span> <span>Hospitality,</span> <span>and</span> <span>Connection</span></h2>
+        <p class="animated-copy">
+          <span>Warm greetings, shared tea, and coffee</span>
+          <span>bring people closer. In Sudanese</span>
+          <span>hospitality, a guest is welcomed like family.</span>
+          <span>These small acts show respect and</span>
+          <span>create belonging.</span>
+        </p>
+        <button class="info-toggle" id="hospitality-toggle" type="button" aria-expanded="false" aria-controls="hospitality-details">Discover Sudanese Hospitality</button>
+        <div class="scene-details" id="hospitality-details" hidden>
+          <h3>Language, Hospitality, and Connection</h3>
+          <p>Sudan is home to many different languages, cultures, and traditions. Sudanese people are known for their kindness and hospitality. Every guest is welcomed with food and drinks at any time, because sharing what we have is a sign of respect, generosity, and love. These traditions bring people together and create a strong sense of connection.</p>
+        </div>
+        <figure class="scene-image-card">
+          <video id="scene-5-video" src="vedio/scene5.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Sudanese women sharing tea and conversation"></video>
+          <button class="video-sound-toggle" id="scene-5-sound-toggle" type="button" aria-pressed="false">Enable video music</button>
+        </figure>
+      </div>
+    </section>
+
+    <section class="scene choice-scene" id="scene-6" data-title="Discover What Connects Us" aria-labelledby="title-6">
+      <div class="scene-backdrop scene-backdrop-six" aria-hidden="true"></div>
+      <div class="scene-content">
+        <p class="eyebrow">A choice</p>
+        <h2 class="animated-title" id="title-6"><span>Discover</span> <span>What</span> <span>Connects</span> <span>Us</span></h2>
+        <p class="animated-copy">
+          <span>What matters most as I carry my</span>
+          <span>identity forward?</span>
+        </p>
+        <figure class="scene-image-card">
+          <video id="scene-6-video" src="vedio/scene6.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Sudanese families gathered by the Nile"></video>
+          <button class="video-sound-toggle" id="scene-6-sound-toggle" type="button" aria-pressed="false">Enable video music</button>
+        </figure>
+        <div class="choices" aria-label="Choose an ending">
+          <a class="choice" href="#scene-7" data-target="scene-7">
+            <span>Culture and traditions</span>
+            <strong>Explore this path</strong>
+          </a>
+          <a class="choice" href="#scene-8" data-target="scene-8">
+            <span>Family and belonging</span>
+            <strong>Explore this path</strong>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="scene ending" id="scene-7" data-title="My Culture and Traditions" aria-labelledby="title-7">
+      <div class="scene-backdrop scene-backdrop-seven" aria-hidden="true"></div>
+      <div class="scene-model" id="scene-7-model" aria-hidden="true">
+        <canvas></canvas>
+      </div>
+      <div class="scene-content">
+        <p class="eyebrow">First ending</p>
+        <h2 class="animated-title" id="title-7"><span>My</span> <span>Culture</span> <span>and</span> <span>Traditions</span></h2>
+        <p class="animated-copy">
+          <span>I choose to keep learning, celebrating,</span>
+          <span>and sharing my culture. Through its colors,</span>
+          <span>stories, music, and traditions, I can</span>
+          <span>carry Sudan with me wherever I go.</span>
+        </p>
+        <a class="start-link" href="#scene-6">Choose again <span aria-hidden="true">↺</span></a>
+      </div>
+      <div class="scene-song">
+        <h3>Listen to the Sudanese song</h3>
+        <audio id="scene-7-song" src="Audacity/song.mp3" controls preload="none" aria-label="Sudanese song">
+          Your browser does not support audio playback.
+        </audio>
+        <p class="scene-song-status" id="scene-7-song-status" role="status" aria-live="polite" hidden></p>
+      </div>
+      <p class="model-status" id="scene-7-model-status" role="status" aria-live="polite"></p>
+      <label class="model-file-picker" id="scene-7-model-picker" for="scene-7-model-files" hidden>
+        Choose the Sudanese bride GLB file
+        <input id="scene-7-model-files" type="file" accept=".glb,model/gltf-binary">
+      </label>
+    </section>
+
+    <section class="scene ending" id="scene-8" data-title="Family and Belonging" aria-labelledby="title-8">
+      <div class="scene-backdrop scene-backdrop-eight" aria-hidden="true"></div>
+      <div class="scene-content">
+        <p class="eyebrow">Second ending</p>
+        <h2 class="animated-title" id="title-8"><span>Family</span> <span>and</span> <span>Belonging</span></h2>
+        <p class="animated-copy">
+          <span>I belong through the people who shaped me.</span>
+          <span>My family’s stories and love keep me</span>
+          <span>connected to Sudan, and by sharing them,</span>
+          <span>I help our heritage continue.</span>
+        </p>
+        <figure class="scene-image-card">
+          <video id="scene-8-video" src="vedio/scene8.mp4" autoplay muted loop playsinline preload="metadata" aria-label="A Sudanese family sharing a meal together"></video>
+          <button class="video-sound-toggle" id="scene-8-sound-toggle" type="button" aria-pressed="false">Enable video music</button>
+        </figure>
+        <a class="start-link" href="#scene-1">Return to the beginning <span aria-hidden="true">↑</span></a>
+      </div>
+    </section>
+  </main>
+
+  <nav class="scene-nav" aria-label="Story scenes">
+    <ol>
+      <li><a class="active" href="#scene-1" aria-label="Scene 1: Who Am I?" aria-current="step"></a></li>
+      <li><a href="#scene-2" aria-label="Scene 2: Where My Roots Begin"></a></li>
+      <li><a href="#scene-3" aria-label="Scene 3: The Beauty of My Culture"></a></li>
+      <li><a href="#scene-4" aria-label="Scene 4: The Taste of Home"></a></li>
+      <li><a href="#scene-5" aria-label="Scene 5: Language, Hospitality, and Connection"></a></li>
+      <li><a href="#scene-6" aria-label="Scene 6: Discover What Connects Us"></a></li>
+      <li><a href="#scene-7" aria-label="Scene 7: My Culture and Traditions"></a></li>
+      <li><a href="#scene-8" aria-label="Scene 8: Family and Belonging"></a></li>
+    </ol>
+  </nav>
+
+  <div class="progress-line" aria-hidden="true"><span></span></div>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js" defer></script>
+  <script src="scene7-model.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
