@@ -1,0 +1,24 @@
+/* STEP 1 · Buttons that answer back */
+.btn{transition:background var(--fast) ease,transform var(--fast) ease,box-shadow var(--med) var(--ease-out)}
+.btn:hover,.btn:focus-visible{transform:translateY(-2px)}
+.btn:active{transform:translateY(0) scale(.97);transition-duration:60ms}
+
+.more span{transition:transform var(--med) var(--ease-spring)}
+.more:hover span,.more:focus-visible span{transform:translateX(6px)}
+
+.logo svg{transition:transform var(--med) var(--ease-spring)}
+.logo:hover svg{transform:rotate(-18deg) scale(1.15)}
+
+.nav ul a{transition:opacity var(--fast)}
+.pill{transition:background var(--fast),color var(--fast),transform var(--fast)}
+.pill:active{transform:scale(.96)}
+/* STEP 2 · A headline that arrives word by word */
+.hero h1 .w{
+  display:inline-block;                                  /* inline spans ignore transform */
+  animation:rise-in var(--slow) var(--ease-out) both;
+  animation-delay:calc(var(--i) * 140ms + 120ms);        /* 120, 260, 400 ms */
+}
+@keyframes rise-in{from{opacity:0;transform:translateY(.55em) rotate(2deg)}}
+
+.hero .lede,.hero .ctas{animation:rise-in var(--slow) var(--ease-out) both;animation-delay:620ms}
+.hero .ctas{animation-delay:760ms}
